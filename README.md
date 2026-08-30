@@ -6,7 +6,7 @@
 
 -**HOSPITAL MANAGEMENT SYSTEM** The Hospital Management System is a backend-driven platform designed to efficiently manage patient records, appointments, and medical data. The project emphasizes backend architecture, database management, and system reliability, ensuring that medical information is stored, accessed, and updated securely and accurately. The tech stack includes Java for backend logic, MySQL for database management, REST APIs for data communication, and JUnit along with integration testing to maintain system quality and robustness. This project allows for scalable and reliable management of healthcare operations while strengthening backend and full stack development skills.
 
-- EMAIL **milkakerubo@gmail.com**
+- EMAIL **milkaochengo@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
